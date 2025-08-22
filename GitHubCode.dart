@@ -60,7 +60,7 @@ git add -p           # হাঙ্ক ধরে ধরে যোগ (ইন্�
 
 
 */
-/*git remote add origin <url>
+/*git remote add origin https://github.com/hamza787bintariq/TestRepository
 
 
 */
