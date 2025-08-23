@@ -51,39 +51,7 @@ git add -p           # হাঙ্ক ধরে ধরে যোগ (ইন্�
 
 */
 
-
-/*git push
-
-
-*/
-/*git branch -M  main
-
-
-*/
-/*git remote add origin https://github.com/hamza787bintariq/TestRepository
-
-
-*/
-/*git commit -m "<কমিটের একটা নাম দিতে হবে যে আমি এটা কেন চেঞ্জ করেছি যাতে অন্য প্রোগ্রামার বুঝতে পারে>"
-
-
-*/
-/*clear
-
-
-*/
-/*git push -u origin main
-
-
-*/
-/*git diff
-///যেগুলো চেঞ্জ করেছি সেগুলো দেখাবে
-
-*/
-/*git log
-/// ডেট তারিখ দেখাবে কবে কি চেঞ্জ হয়েছে
-
-*/
+//
 /*git
 
 
