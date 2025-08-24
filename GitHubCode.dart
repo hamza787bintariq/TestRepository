@@ -52,7 +52,7 @@ git add -p           # হাঙ্ক ধরে ধরে যোগ (ইন্�
 */
 
 //
-/*git
+/* git log --online --graph  --decorate --All
 
 
 */
